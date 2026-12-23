@@ -1,0 +1,25 @@
+/* Design tokens from the README. Use these variables everywhere instead of typing colours again. */
+:root {
+  --color-primary: #f59e0b;
+  --color-primary-dark: #b45309;
+  --color-ink: #1f2937;
+  --color-muted: #6b7280;
+  --color-bg-alt: #fff7ed;
+  --color-border: #e5e7eb;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--color-ink);
+  line-height: 1.6;
+}
+
+/* 1. Phone styles first (no media query) */
+
+/* 2. Tablet: @media (min-width: 768px) { ... } */
+
+/* 3. Desktop: @media (min-width: 1280px) { ... } */
