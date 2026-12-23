@@ -7,18 +7,106 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- TODO: header: logo "IftiinSolar" ("Solar" in amber) and nav links to #features, #how, #pricing -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Iftiin<span>Solar</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
   <main>
-    <!-- TODO: hero: eyebrow text, h1, lead paragraph, two buttons, and the sun + lamp illustration -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Clean light, no bills</p>
+          <h1>Solar lamps that light your home all night</h1>
+          <p class="lead">Charge in the sun for a day, get 12 hours of bright light and a phone charger built in. Pay in small monthly steps with your mobile wallet.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">See plans</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="lamp"><div class="lamp-glow"></div></div>
+        </div>
+      </div>
+    </section>
 
-    <!-- TODO: section id="features": title and 3 cards -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Why families choose Iftiin</h2>
+        <div class="features">
+          <article class="card">
+            <div class="icon" aria-hidden="true">☀</div>
+            <h3>12 hours of light</h3>
+            <p>One day of sun gives a full night of bright, steady light. No fuel, no smoke.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3>Phone charging</h3>
+            <p>A USB port charges your phone while the lamp is on. Stay connected after dark.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">✓</div>
+            <h3>2-year warranty</h3>
+            <p>If it breaks, we fix or replace it. Our local team is one call away.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <!-- TODO: section id="how": title and 3 numbered steps (use an <ol>) -->
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">How it works</h2>
+        <ol class="steps">
+          <li><span class="step-num">1</span><h3>Pick a plan</h3><p>Choose the lamp that fits your home.</p></li>
+          <li><span class="step-num">2</span><h3>Pay a small deposit</h3><p>Pay with your mobile wallet and we deliver in 3 days.</p></li>
+          <li><span class="step-num">3</span><h3>Own it</h3><p>Pay monthly. After 12 months, the lamp is yours.</p></li>
+        </ol>
+      </div>
+    </section>
 
-    <!-- TODO: section id="pricing": title and 3 plan cards, the middle one highlighted with a "Most popular" badge -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Plans</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Lamp</h3>
+            <p class="price">$3<span>/month</span></p>
+            <ul><li>1 solar lamp</li><li>8 hours of light</li><li>1-year warranty</li></ul>
+            <a class="btn btn-ghost" href="#">Choose Lamp</a>
+          </article>
+          <article class="plan plan-featured">
+            <p class="badge">Most popular</p>
+            <h3>Home</h3>
+            <p class="price">$6<span>/month</span></p>
+            <ul><li>2 solar lamps</li><li>12 hours of light</li><li>Phone charging</li><li>2-year warranty</li></ul>
+            <a class="btn btn-primary" href="#">Choose Home</a>
+          </article>
+          <article class="plan">
+            <h3>Shop</h3>
+            <p class="price">$10<span>/month</span></p>
+            <ul><li>4 solar lamps</li><li>12 hours of light</li><li>2 phone chargers</li><li>2-year warranty</li></ul>
+            <a class="btn btn-ghost" href="#">Choose Shop</a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- TODO: footer: logo, cities, copyright -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo">Iftiin<span>Solar</span></p>
+      <p>Hargeisa · Burao · Berbera</p>
+      <p><small>&copy; 2027 Iftiin Solar</small></p>
+    </div>
+  </footer>
 </body>
 </html>
